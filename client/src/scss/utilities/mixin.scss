@@ -7,9 +7,10 @@
   width: 20rem;
   font-size: $fontSize;
   color: $fontColor;
-  border: 0;
+  border: solid 1px transparent;
   border-radius: 0.3rem;
   cursor: pointer;
+  transition: all 0.2s ease-in-out;
   &:hover {
     background: #ba4b01;
     border: solid 1px #fff;
