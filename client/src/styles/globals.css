@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  font-size: 100%;
+
+  /* Palette - Teal Accent & Dark Gray Backgrounds */
+  font-family: 'Inter', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color-scheme: dark;
+
+  --primary-color: #14b8a6; /* Teal 500  */
+  --primary-hover: #0d9488; /* Teal 600 */
+  --primary-text: #ffffff;
+
+  --bg-app: #121212; /* Very dark gray, almost black */
+  --bg-panel: #1e1e1e; /* Slightly lighter for sidebar/editor */
+  --bg-element: #2d2d2d; /* Inputs, items */
+
+  --text-main: #e5e7eb; /* Gray 200 */
+  --text-muted: #9ca3af; /* Gray 400 */
+
+  --border-color: #404040;
+  --danger-color: #ef4444;
+
+  --header-height: 4.375rem; /* 70px */
+  --max-width: 85.375rem; /* 1366px */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  line-height: 1.5;
+  font-size: 1rem;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling for Webkit */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-app);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}

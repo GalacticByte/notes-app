@@ -1,0 +1,62 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--bg-panel);
+  border-right: 1px solid var(--border-color);
+}
+
+.noteList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+}
+
+.noteItem {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.noteButton {
+  /* Reset button styles */
+  background: transparent;
+  border: none;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+
+  /* Make it fill the parent and align text */
+  width: 100%;
+  text-align: left;
+  padding: 1rem;
+  transition: background-color 0.2s;
+}
+
+.noteButton:hover {
+  background-color: var(--bg-element);
+}
+
+.noteButton.active {
+  background-color: var(--bg-element);
+  border-left: 0.25rem solid var(--primary-color);
+}
+
+.noteTitle {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-main);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.noteExcerpt {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

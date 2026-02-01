@@ -1,9 +1,0 @@
-{
-  "compilerOptions": {
-    "target": "esnext",
-    "module": "esnext",
-    "strict": true,
-    "moduleResolution": "node"
-  },
-  "eslint.validate": ["javascript", "javascriptreact", "vue"]
-}
