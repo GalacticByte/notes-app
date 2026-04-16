@@ -12,7 +12,7 @@
   "dependencies": {
     "@tanstack/react-query": "^5.90.20",
     "axios": "^1.13.4",
-    "dompurify": "^3.3.1",
+    "dompurify": "^3.4.0",
     "html-to-pdfmake": "^2.5.32",
     "marked": "^17.0.1",
     "pdfmake": "^0.3.3",
